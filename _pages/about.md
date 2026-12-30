@@ -4,7 +4,7 @@ title: home
 permalink: /
 nav: true
 nav_order: 1
-subtitle: <span class='subtitle-accent'>Ph.D. Candidate @ <a href='https://www.cuhk.edu.hk/'>CUHK MMLab</a> · Tencent Hunyuan</span>
+subtitle: <span class='subtitle-accent'>Ph.D. Candidate @ <a href='https://www.cuhk.edu.hk/'>CUHK MMLab</a> · Tencent Hunyuan LLM</span>
 
 profile:
   align: right
@@ -27,12 +27,8 @@ latest_posts:
 
 <div class="home-intro">
   <p>I am a fourth-year Ph.D. student at <a href="https://mmlab.ie.cuhk.edu.hk/">MMLab</a>, The Chinese University of Hong Kong, advised by <a href="http://people.eecs.berkeley.edu/~xyyue/">Prof. Xiangyu Yue</a>.</p>
-  <p>I am currently working with the pre-training team at <strong>Tencent Hunyuan</strong>, where I contribute to building the <strong>Hunyuan Video</strong> and <strong>Hunyuan Image</strong> series of models.</p>
+  <p>At Tencent, I am responsible for <strong>video understanding</strong> in <strong>Hunyuan LLM</strong>. My work spans pre-training, continued training (CT), and post-training.</p>
   <p>My research goal is to develop <strong>simple, scalable, and systematic</strong> approaches for generative and multimodal models.</p>
-  <div class="job-market-note">
-    <span class="job-market-label">2027 Job Market</span>
-    <span>I will be on the 2027 job market. Please feel free to <a href="mailto:kaixionggong@gmail.com">contact me</a> to discuss potential opportunities.</span>
-  </div>
 </div>
 
 <section id="news" class="home-section">
@@ -50,7 +46,8 @@ latest_posts:
     </div>
     <div class="entry-subtitle">Research Intern</div>
     <div class="entry-description">Mentors: Jian-Wei Zhang and Miles Yang</div>
-    <div class="entry-description"><strong>Working on:</strong> Video generation pre-training, VAE development, data scaling, and unified understanding and generation</div>
+    <div class="entry-description">Responsible for <strong>video understanding</strong> in <strong>Hunyuan LLM</strong> across pre-training, CT, and post-training.</div>
+    <div class="entry-description">Previously worked on video generation pre-training, VAE development, data scaling, and unified understanding and generation.</div>
     <div class="entry-description"><strong>Core Contribution:</strong> Hunyuan Video</div>
     <div class="entry-description"><strong>Contribution:</strong> Hunyuan Image</div>
   </div>
@@ -178,33 +175,6 @@ latest_posts:
     margin-bottom: 1rem;
   }
 
-  .job-market-note {
-    display: flex;
-    align-items: center;
-    gap: 0.85rem;
-    margin-top: 1.25rem;
-    padding: 0.9rem 1rem;
-    border: 1px solid rgba(42, 138, 138, 0.28);
-    border-left: 4px solid var(--global-theme-color);
-    border-radius: 0.65rem;
-    background: rgba(42, 138, 138, 0.07);
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
-    font-size: 1rem;
-    line-height: 1.55;
-  }
-
-  .job-market-label {
-    flex-shrink: 0;
-    padding: 0.2rem 0.55rem;
-    border-radius: 999px;
-    background: var(--global-theme-color);
-    color: #fff;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.03em;
-    text-transform: uppercase;
-  }
-
   .home-section {
     clear: both;
     padding-top: 3rem;
@@ -295,12 +265,6 @@ latest_posts:
   @media (max-width: 576px) {
     .home-section {
       padding-top: 2.5rem;
-    }
-
-    .job-market-note {
-      align-items: flex-start;
-      flex-direction: column;
-      gap: 0.55rem;
     }
 
     .entry-row {
